@@ -124,8 +124,6 @@ As part of building Rafiki AI, I am researching existing AI tools to understand 
 
 The goal is **not to replicate** existing products, but to learn from them and identify ways Rafiki AI can better support neurodivergent university students while remaining ethical, accessible, and human-centred.
 
-📄 See the full write-up: [`research/competitor-analysis.md`](./research/competitor-analysis.md)
-
 This research will continue throughout the development of the project.
 
 ---
